@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+input,textarea{
+    border: 2px solid gray;
+    padding: 2px;
+    border-radius: 4px;
+
+}
+input::placeholder,textarea::placeholder{
+    padding: 4px;
+}
